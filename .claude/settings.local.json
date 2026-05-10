@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Path \"d:\\\\Github\\\\stratyonv2-frontend\" -Force | Select-Object Name, @{Name=\"Type\";Expression={if\\($_.PSIsContainer\\){\"Dir\"}else{\"File\"}}} | Format-Table -AutoSize)",
+      "PowerShell(Get-ChildItem -Path \"d:\\\\Github\\\\stratyonv2-frontend\" -Force | ForEach-Object { \"{0} \\({1}\\)\" -f $_.Name, $\\(if\\($_.PSIsContainer\\){\"dir\"}else{\"file\"}\\) })",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\omera\\\\.claude\\\\projects\\\\d--Github-stratyonv2-frontend\\\\memory\\\\\" -ErrorAction SilentlyContinue 2>$null | ForEach-Object { $_.Name })",
+      "PowerShell(Get-ChildItem -Path \"d:\\\\Github\\\\stratyonv2-frontend\\\\.claude\" -Recurse -Force | Select-Object Name, @{Name=\"RelativePath\";Expression={$_.FullName -replace [regex]::Escape\\(\"d:\\\\Github\\\\stratyonv2-frontend\\\\.claude\\\\\"\\), \"\"}})",
+      "PowerShell(\\(Get-Item \"d:\\\\Github\\\\stratyonv2-frontend\" -Force\\).Attributes; \\(Get-ChildItem \"d:\\\\Github\\\\stratyonv2-frontend\" -Force\\).Count)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\omera\\\\.claude\\\\projects\\\\d--Github-stratyonv2-frontend\" -Recurse -Force | Select-Object Name, @{Name=\"Type\";Expression={if\\($_.PSIsContainer\\){\"Dir\"}else{\"File\"}}})",
+      "PowerShell(\\(Get-Item \"d:\\\\Github\\\\stratyonv2-frontend\"\\).GetFileSystemEntries\\(\\).Count)",
+      "PowerShell([System.IO.Directory]::GetFileSystemEntries\\(\"d:\\\\Github\\\\stratyonv2-frontend\"\\).Length)",
+      "Read(//d/Github/**)",
+      "Bash(npx create-next-app@latest stratyonv2-frontend --typescript --tailwind --app --src-dir --import-alias \"@/*\" --no-eslint --yes)"
+    ]
+  }
+}
