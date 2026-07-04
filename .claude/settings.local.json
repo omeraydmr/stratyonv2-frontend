@@ -10,7 +10,23 @@
       "PowerShell(\\(Get-Item \"d:\\\\Github\\\\stratyonv2-frontend\"\\).GetFileSystemEntries\\(\\).Count)",
       "PowerShell([System.IO.Directory]::GetFileSystemEntries\\(\"d:\\\\Github\\\\stratyonv2-frontend\"\\).Length)",
       "Read(//d/Github/**)",
-      "Bash(npx create-next-app@latest stratyonv2-frontend --typescript --tailwind --app --src-dir --import-alias \"@/*\" --no-eslint --yes)"
+      "Bash(npx create-next-app@latest stratyonv2-frontend --typescript --tailwind --app --src-dir --import-alias \"@/*\" --no-eslint --yes)",
+      "Bash(npm install *)",
+      "Bash(npx shadcn@latest init --yes --base-color slate --style new-york)",
+      "Bash(npm cache *)",
+      "Bash(npx shadcn@latest init --yes)",
+      "Bash(npx shadcn@latest init)",
+      "Bash(npx shadcn@latest init --help)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(mkdir -p \"C:\\\\Users\\\\omera\\\\.claude\\\\projects\\\\d--Github-stratyonv2-frontend\\\\memory\" 2>&1 && echo \"ok\")",
+      "Bash(mkdir -p \"d:\\\\Github\\\\stratyonv2-frontend\\\\src\\\\app\\\\\\(auth\\)\\\\login\" \"d:\\\\Github\\\\stratyonv2-frontend\\\\src\\\\app\\\\\\(dashboard\\)\\\\reports\\\\[id]\" \"d:\\\\Github\\\\stratyonv2-frontend\\\\src\\\\app\\\\\\(dashboard\\)\\\\settings\" 2>&1 && echo \"ok\")",
+      "Bash(Get-Content \"d:\\\\Github\\\\stratyonv2-frontend\\\\src\\\\services\\\\auth.ts\", \"d:\\\\Github\\\\stratyonv2-frontend\\\\src\\\\services\\\\reports.ts\", \"d:\\\\Github\\\\stratyonv2-frontend\\\\src\\\\services\\\\firms.ts\", \"d:\\\\Github\\\\stratyonv2-frontend\\\\src\\\\services\\\\chatbot.ts\")",
+      "Bash(git add *)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\omera\\.claude\\projects\\d--Github-stratyonv2-frontend\\memory",
+      "d:\\Github\\stratyonv2-frontend\\src\\app\\(dashboard)\\reports"
     ]
   }
 }

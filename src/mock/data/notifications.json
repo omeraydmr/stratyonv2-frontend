@@ -1,0 +1,74 @@
+[
+  {
+    "id": "notif_008",
+    "title": "Q2 2026 Revenue Analysis ready",
+    "body": "Q2 2026 Revenue & Growth Analysis scored 79/100. Revenue up 14.2% QoQ.",
+    "type": "report",
+    "read": false,
+    "createdAt": "2026-05-08T13:15:00Z",
+    "href": "/reports/rpt_008"
+  },
+  {
+    "id": "notif_007",
+    "title": "New report started",
+    "body": "Q3 2026 Strategic Outlook Report analysis has begun.",
+    "type": "info",
+    "read": false,
+    "createdAt": "2026-05-10T08:05:00Z",
+    "href": "/reports/rpt_003"
+  },
+  {
+    "id": "notif_004",
+    "title": "Competitive Landscape report ready",
+    "body": "Competitive Landscape & Market Positioning Analysis scored 74/100.",
+    "type": "report",
+    "read": false,
+    "createdAt": "2026-03-25T15:30:00Z",
+    "href": "/reports/rpt_004"
+  },
+  {
+    "id": "notif_001",
+    "title": "Q1 2026 report completed",
+    "body": "Q1 2026 Strategic Performance Analysis scored 82/100 — your highest score yet.",
+    "type": "report",
+    "read": true,
+    "createdAt": "2026-01-20T14:30:00Z",
+    "href": "/reports/rpt_001"
+  },
+  {
+    "id": "notif_002",
+    "title": "Risk Assessment completed",
+    "body": "Technology Infrastructure Risk Assessment scored 64/100. Action required on EOL systems.",
+    "type": "warning",
+    "read": true,
+    "createdAt": "2026-02-14T16:00:00Z",
+    "href": "/reports/rpt_002"
+  },
+  {
+    "id": "notif_006",
+    "title": "Q4 2025 Year-End report ready",
+    "body": "Q4 2025 Year-End Performance Report scored 71/100. Revenue target exceeded.",
+    "type": "report",
+    "read": true,
+    "createdAt": "2025-12-10T17:00:00Z",
+    "href": "/reports/rpt_007"
+  },
+  {
+    "id": "notif_005",
+    "title": "Q3 2025 review completed",
+    "body": "Q3 2025 Operational Review scored 63/100. Cloud migration Phase 1 on track.",
+    "type": "report",
+    "read": true,
+    "createdAt": "2025-09-22T14:45:00Z",
+    "href": "/reports/rpt_006"
+  },
+  {
+    "id": "notif_003",
+    "title": "Baseline assessment completed",
+    "body": "Q2 2025 Baseline Assessment scored 58/100. Strategic roadmap recommended.",
+    "type": "report",
+    "read": true,
+    "createdAt": "2025-07-09T11:20:00Z",
+    "href": "/reports/rpt_005"
+  }
+]

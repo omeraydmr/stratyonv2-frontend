@@ -1,0 +1,56 @@
+[
+  {
+    "id": "msg_001",
+    "role": "assistant",
+    "content": "Hello! I'm your strategic advisor. I have access to all your firm's reports, KPIs, and performance history. I can help you understand trends, identify risks, compare periods, or explore recommendations. What would you like to dig into?",
+    "createdAt": "2025-07-10T10:00:00Z"
+  },
+  {
+    "id": "msg_002",
+    "role": "user",
+    "content": "How have we been progressing since our first report?",
+    "createdAt": "2026-01-21T09:00:00Z"
+  },
+  {
+    "id": "msg_003",
+    "role": "assistant",
+    "content": "Great question — your trajectory is genuinely encouraging. Your overall score has climbed from 58 in Q2 2025 to 82 in Q1 2026, a 41% improvement over three quarters. The biggest gains came from digital transformation adoption (now 78%, up from 52%) and operational efficiency. The main area still lagging is tech debt — it's actually widened from 23% to 29% of your stack, so that's where the most value is sitting untapped.",
+    "createdAt": "2026-01-21T09:00:45Z"
+  },
+  {
+    "id": "msg_004",
+    "role": "user",
+    "content": "What's our biggest risk right now?",
+    "createdAt": "2026-02-15T11:30:00Z"
+  },
+  {
+    "id": "msg_005",
+    "role": "assistant",
+    "content": "Based on your February Risk Assessment, you have two converging risks that deserve immediate attention: (1) Three server clusters reaching end-of-life within 6 months — these cover about 34% of production workloads with no patch coverage. (2) An under-resourced disaster recovery plan covering only 64% of critical systems. Together these mean a significant infrastructure incident could result in extended downtime with no tested recovery path for over a third of your systems. The good news is both have clear, costed remediation paths in the report recommendations.",
+    "createdAt": "2026-02-15T11:31:10Z"
+  },
+  {
+    "id": "msg_006",
+    "role": "user",
+    "content": "How are we doing against our competitors?",
+    "createdAt": "2026-03-26T14:00:00Z"
+  },
+  {
+    "id": "msg_007",
+    "role": "assistant",
+    "content": "Your March Competitive Landscape report paints a mixed picture. The headline positive: your win rate against primary competitors is 61%, up from 54% a year ago — that's a meaningful improvement in head-to-head deals. However, a well-funded Series B competitor is targeting your exact verticals, and the estimate is 12–18 months to feature parity on AI capabilities. The recommendation is to accelerate your AI roadmap now while the gap exists. SMB pricing is also under pressure — two new entrants are competing on price and your margins have taken a hit from matching their discounts.",
+    "createdAt": "2026-03-26T14:01:20Z"
+  },
+  {
+    "id": "msg_008",
+    "role": "user",
+    "content": "What drove the strong Q2 revenue result?",
+    "createdAt": "2026-05-09T09:15:00Z"
+  },
+  {
+    "id": "msg_009",
+    "role": "assistant",
+    "content": "Q2 was your best quarter on record — €2.6M, up 14.2% from Q1. Three factors drove it: (1) Two new enterprise contracts worth €1.1M ARR closed in May, both attributed to the product improvements shipped in Q1. (2) Net Revenue Retention hit 112%, meaning existing customers expanded their spend faster than any churned — the account expansion programme is working. (3) CAC dropped 7% from improved organic search performance, so you're winning more deals at lower cost. The one watch-out is gross margin compressing from 71% to 68% as cloud costs scaled faster than revenue — worth addressing before it becomes structural.",
+    "createdAt": "2026-05-09T09:16:05Z"
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "firm": {
+    "id": "firm_001",
+    "name": "Acme Technologies Inc.",
+    "industry": "technology",
+    "size": "51-200",
+    "goals": ["digital_transformation", "operational_efficiency", "revenue_growth", "risk_management"],
+    "createdAt": "2025-06-15T00:00:00Z",
+    "updatedAt": "2026-05-01T00:00:00Z"
+  },
+  "metrics": {
+    "overallScore": 79,
+    "trend": "up",
+    "trendPercent": 11.3,
+    "reportCount": 8,
+    "lastReportDate": "2026-05-10T08:00:00Z",
+    "kpis": [
+      {
+        "label": "Overall Score",
+        "value": 79,
+        "unit": "/100",
+        "change": 11.3,
+        "status": "good"
+      },
+      {
+        "label": "Reports Completed",
+        "value": 7,
+        "change": null,
+        "status": "good"
+      },
+      {
+        "label": "Risk Level",
+        "value": "Medium",
+        "change": null,
+        "status": "warning"
+      },
+      {
+        "label": "Efficiency Index",
+        "value": 87,
+        "unit": "%",
+        "change": 4.8,
+        "status": "good"
+      },
+      {
+        "label": "Revenue Growth",
+        "value": 14.2,
+        "unit": "%",
+        "change": 4.8,
+        "status": "good"
+      },
+      {
+        "label": "Talent Retention",
+        "value": 84,
+        "unit": "%",
+        "change": 3.2,
+        "status": "warning"
+      }
+    ]
+  }
+}

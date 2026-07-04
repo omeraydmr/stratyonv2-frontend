@@ -1,0 +1,366 @@
+{
+  "rpt_005": {
+    "findings": [
+      {
+        "id": "f1",
+        "severity": "warning",
+        "title": "Digital Maturity Below Industry Average",
+        "detail": "Current digital adoption score of 52% sits 9 points below the mid-market technology sector median. Core process automation and cloud utilisation are the primary gaps."
+      },
+      {
+        "id": "f2",
+        "severity": "warning",
+        "title": "Operational Workflow Fragmentation",
+        "detail": "14 distinct tools are in active use across sales, finance, and operations with no centralised integration layer. Estimated 6.2 hours per employee per week lost to context switching."
+      },
+      {
+        "id": "f3",
+        "severity": "positive",
+        "title": "Strong Financial Controls",
+        "detail": "Internal audit found no material weaknesses in financial reporting processes. Budget variance tracking is timely and accurate across all departments."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "r1",
+        "priority": "high",
+        "title": "Define a 12-Month Digital Roadmap",
+        "detail": "Engage stakeholders across departments to identify the top 5 automation and integration priorities. Allocate a dedicated budget line for digital transformation initiatives in H2 2025.",
+        "effort": "Medium",
+        "impact": "High"
+      },
+      {
+        "id": "r2",
+        "priority": "medium",
+        "title": "Consolidate the Tool Landscape",
+        "detail": "Audit all active SaaS subscriptions and identify 3–5 platforms that can be decommissioned or replaced by existing tools. Target a 20% reduction in tool count within 6 months.",
+        "effort": "Low",
+        "impact": "Medium"
+      }
+    ]
+  },
+  "rpt_006": {
+    "findings": [
+      {
+        "id": "f1",
+        "severity": "positive",
+        "title": "Cloud Migration Phase 1 On Schedule",
+        "detail": "First three application workloads successfully migrated to cloud infrastructure. Cost per compute unit reduced by 18% versus on-premise baseline."
+      },
+      {
+        "id": "f2",
+        "severity": "positive",
+        "title": "Efficiency Initiative Gaining Traction",
+        "detail": "Process automation pilots in Finance and Customer Success delivered a combined 410 hours of manual effort saved per month since rollout in August."
+      },
+      {
+        "id": "f3",
+        "severity": "critical",
+        "title": "Talent Pipeline at Risk",
+        "detail": "Three senior engineers resigned in Q3. Open technical headcount stands at 9 roles — the highest level in two years. Time-to-hire has increased to 78 days, above the 45-day target."
+      },
+      {
+        "id": "f4",
+        "severity": "warning",
+        "title": "Customer Onboarding Cycle Still Long",
+        "detail": "Average customer time-to-value remains at 47 days, unchanged from Q2. Two enterprise clients flagged this in QBRs as a satisfaction risk."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "r1",
+        "priority": "high",
+        "title": "Launch Talent Acquisition Sprint",
+        "detail": "Partner with two specialist tech recruiters for a 90-day sourcing sprint. Review compensation bands against current market data — benchmarking indicates a 12–15% gap at senior levels.",
+        "effort": "Medium",
+        "impact": "High"
+      },
+      {
+        "id": "r2",
+        "priority": "high",
+        "title": "Accelerate Cloud Migration Phases 2 & 3",
+        "detail": "Build on Phase 1 momentum by scheduling Phase 2 workloads for migration in Q4. Aim to reach 70% cloud coverage by year-end.",
+        "effort": "High",
+        "impact": "High"
+      },
+      {
+        "id": "r3",
+        "priority": "medium",
+        "title": "Re-engineer Customer Onboarding",
+        "detail": "Map the current 47-day onboarding journey and identify the top 3 bottlenecks. A target of 30 days is achievable with automation of the provisioning and training steps.",
+        "effort": "Medium",
+        "impact": "Medium"
+      }
+    ]
+  },
+  "rpt_007": {
+    "findings": [
+      {
+        "id": "f1",
+        "severity": "positive",
+        "title": "Revenue Growth Exceeds Annual Target",
+        "detail": "Full-year revenue reached €8.3M, representing 9.4% YoY growth and beating the 7.5% target. Enterprise segment was the primary driver, growing 22% on new logo wins."
+      },
+      {
+        "id": "f2",
+        "severity": "positive",
+        "title": "Retention Initiative Showing Early Results",
+        "detail": "The talent retention programme launched in November reduced Q4 voluntary attrition to 3.2%, compared to 6.1% in Q3. Structured career pathing and compensation adjustments are cited as key factors."
+      },
+      {
+        "id": "f3",
+        "severity": "warning",
+        "title": "Net Promoter Score Declined Slightly",
+        "detail": "NPS dropped from 47 to 42 in the December survey. Open-text feedback highlights product release velocity and support response times as the primary friction points."
+      },
+      {
+        "id": "f4",
+        "severity": "warning",
+        "title": "Technology Debt Still Unaddressed",
+        "detail": "Legacy components flagged in Q2 remain on the roadmap but un-prioritised. The debt-to-investment ratio has widened from 23% to 29% as new features were shipped on top of ageing foundations."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "r1",
+        "priority": "high",
+        "title": "Dedicate a Team to Tech Debt Reduction",
+        "detail": "Ring-fence 20% of engineering capacity in H1 2026 exclusively for legacy system remediation. Begin with the three highest-risk components identified in Q2.",
+        "effort": "High",
+        "impact": "High"
+      },
+      {
+        "id": "r2",
+        "priority": "medium",
+        "title": "Improve Support SLA Adherence",
+        "detail": "Review tier-2 support routing and staffing ratios. Current first-response time of 8.4 hours should be reduced to 4 hours to align with enterprise SLA commitments.",
+        "effort": "Low",
+        "impact": "Medium"
+      },
+      {
+        "id": "r3",
+        "priority": "low",
+        "title": "Sustain the Retention Programme",
+        "detail": "The Q4 attrition improvement is an early signal, not a trend. Continue quarterly compensation benchmarking and expand the mentorship programme to mid-level roles in Q1 2026.",
+        "effort": "Low",
+        "impact": "Medium"
+      }
+    ]
+  },
+  "rpt_001": {
+    "findings": [
+      {
+        "id": "f1",
+        "severity": "positive",
+        "title": "Digital Transformation Leadership",
+        "detail": "Your firm's digital adoption rate of 78% exceeds the industry median of 61%. Cloud infrastructure utilisation and automation tooling are particular strengths, contributing directly to the 12% efficiency improvement this quarter."
+      },
+      {
+        "id": "f2",
+        "severity": "positive",
+        "title": "Operational Efficiency Gains",
+        "detail": "Process automation initiatives delivered a 12% reduction in manual overhead, translating to an estimated €340,000 in annualised cost savings versus Q4 2025 baseline."
+      },
+      {
+        "id": "f3",
+        "severity": "warning",
+        "title": "Technology Debt Accumulation",
+        "detail": "Legacy system components account for 29% of the current stack. Without remediation, these will constrain scalability and increase cyber-exposure over the next 18 months. This has widened from 23% in Q2 2025."
+      },
+      {
+        "id": "f4",
+        "severity": "critical",
+        "title": "Talent Retention Risk",
+        "detail": "Voluntary attrition in technical roles reached 18% in H2 2025, significantly above the sector benchmark of 11%. Despite the retention programme launched in November, lagging indicators in Q1 show the impact has yet to stabilise."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "r1",
+        "priority": "high",
+        "title": "Accelerate Legacy System Migration",
+        "detail": "Prioritise migration of the top 3 legacy components. Estimated 6-month effort with projected risk-score improvement of 14 points and €180,000 annual maintenance cost reduction.",
+        "effort": "High",
+        "impact": "High"
+      },
+      {
+        "id": "r2",
+        "priority": "high",
+        "title": "Implement Structured Retention Programme",
+        "detail": "Introduce career-pathing frameworks, quarterly compensation benchmarking against market, and a technical mentorship programme to reduce attrition to below 12% by Q3 2026.",
+        "effort": "Medium",
+        "impact": "High"
+      },
+      {
+        "id": "r3",
+        "priority": "medium",
+        "title": "Expand Automation Coverage",
+        "detail": "Extend RPA coverage to Finance and HR workflows. A further 8–10% efficiency gain is achievable within Q3 2026 based on current automation maturity.",
+        "effort": "Medium",
+        "impact": "Medium"
+      }
+    ]
+  },
+  "rpt_002": {
+    "findings": [
+      {
+        "id": "f1",
+        "severity": "critical",
+        "title": "End-of-Life Infrastructure Components",
+        "detail": "Three core server clusters are running software versions that will reach end-of-life within 6 months, creating unpatched vulnerability windows estimated to cover 34% of production workloads."
+      },
+      {
+        "id": "f2",
+        "severity": "warning",
+        "title": "Incomplete Disaster Recovery Coverage",
+        "detail": "Only 64% of critical systems are covered by the current DR plan. The remaining 36% have no tested failover path, representing a potential 14-hour recovery window in a full-infrastructure incident."
+      },
+      {
+        "id": "f3",
+        "severity": "warning",
+        "title": "Access Control Policy Gaps",
+        "detail": "Privileged access review identified 23 accounts with elevated permissions that exceed role requirements. No automated de-provisioning process exists for departing employees."
+      },
+      {
+        "id": "f4",
+        "severity": "positive",
+        "title": "Strong Security Posture for Core Systems",
+        "detail": "SOC2 Type II compliance maintained across all primary customer-facing systems. Annual penetration test found no critical vulnerabilities in the production environment — a consecutive year of clean results."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "r1",
+        "priority": "high",
+        "title": "Immediate EOL System Remediation",
+        "detail": "Upgrade the three identified clusters to supported versions within 90 days. Engage vendor support contracts before EOL dates. Estimated cost: €45,000 for hardware refresh and migration effort.",
+        "effort": "High",
+        "impact": "High"
+      },
+      {
+        "id": "r2",
+        "priority": "high",
+        "title": "Expand DR Plan Coverage to 100%",
+        "detail": "Document and test failover paths for the remaining 36% of critical systems. Schedule a full DR drill within Q2 2026 and aim for quarterly drills thereafter.",
+        "effort": "Medium",
+        "impact": "High"
+      },
+      {
+        "id": "r3",
+        "priority": "medium",
+        "title": "Automate Access De-provisioning",
+        "detail": "Integrate the HR system with the identity provider to trigger automatic access revocation on employee departure. Resolve the 23 over-privileged accounts within 30 days.",
+        "effort": "Low",
+        "impact": "Medium"
+      }
+    ]
+  },
+  "rpt_004": {
+    "findings": [
+      {
+        "id": "f1",
+        "severity": "positive",
+        "title": "Differentiated Position in Mid-Market Automation",
+        "detail": "Customer surveys and win/loss analysis confirm a clear product differentiation advantage in mid-market enterprise automation. Win rate against primary competitors stands at 61% — up from 54% a year ago."
+      },
+      {
+        "id": "f2",
+        "severity": "warning",
+        "title": "Pricing Pressure in the SMB Segment",
+        "detail": "Two new entrants are competing aggressively on price in the SMB tier. Average deal size has declined 9% over two quarters as the firm has matched discounts to retain deals."
+      },
+      {
+        "id": "f3",
+        "severity": "warning",
+        "title": "Partner Channel Underutilised",
+        "detail": "The reseller partner programme accounts for only 8% of new ARR, against an industry benchmark of 25–35% for firms of similar scale. Channel enablement investment has been minimal."
+      },
+      {
+        "id": "f4",
+        "severity": "critical",
+        "title": "Emerging Competitor with VC Backing",
+        "detail": "A Series B competitor raised €18M in February and is targeting your top three verticals with a modern, AI-native product. Time-to-feature-parity is estimated at 12–18 months based on job postings and product releases."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "r1",
+        "priority": "high",
+        "title": "Accelerate AI Feature Roadmap",
+        "detail": "Prioritise the top three AI-native capabilities identified in the product roadmap review. Shipping these within 6 months is critical to maintaining the differentiation gap before the competitor reaches parity.",
+        "effort": "High",
+        "impact": "High"
+      },
+      {
+        "id": "r2",
+        "priority": "high",
+        "title": "Reposition SMB Pricing Strategy",
+        "detail": "Introduce a value-metric-based pricing tier for SMB accounts rather than competing on seat price. Focus SMB sales motion on ROI quantification to justify premium positioning.",
+        "effort": "Medium",
+        "impact": "High"
+      },
+      {
+        "id": "r3",
+        "priority": "medium",
+        "title": "Invest in Partner Channel Enablement",
+        "detail": "Hire a dedicated Partner Success Manager and launch a partner portal with deal registration, co-marketing materials, and training certification. Target 15% ARR through channel by year-end.",
+        "effort": "Medium",
+        "impact": "Medium"
+      }
+    ]
+  },
+  "rpt_008": {
+    "findings": [
+      {
+        "id": "f1",
+        "severity": "positive",
+        "title": "Record Revenue Quarter",
+        "detail": "Q2 2026 revenue of €2.6M is the highest in company history. Two new enterprise contracts totalling €1.1M ARR closed in May, driven by the product improvements shipped in Q1."
+      },
+      {
+        "id": "f2",
+        "severity": "positive",
+        "title": "Customer Acquisition Cost Improving",
+        "detail": "CAC decreased from €8,200 to €7,600 in Q2, a 7.3% reduction. Marketing funnel optimisation — particularly organic search improvements — is the primary driver."
+      },
+      {
+        "id": "f3",
+        "severity": "positive",
+        "title": "Net Revenue Retention Above 110%",
+        "detail": "NRR reached 112% in Q2 as expansion revenue from existing accounts more than offset churn. The account expansion programme launched in Q1 is performing above expectations."
+      },
+      {
+        "id": "f4",
+        "severity": "warning",
+        "title": "Gross Margin Compression",
+        "detail": "Gross margin declined from 71% to 68% QoQ as cloud infrastructure costs scaled faster than revenue. Optimisation work is needed before growth continues to compress margins further."
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "r1",
+        "priority": "high",
+        "title": "Cloud Cost Optimisation Programme",
+        "detail": "Conduct a full FinOps audit of cloud spend. Initial analysis suggests 15–20% savings are achievable through reserved instance purchasing, right-sizing, and elimination of idle resources.",
+        "effort": "Medium",
+        "impact": "High"
+      },
+      {
+        "id": "r2",
+        "priority": "medium",
+        "title": "Scale the Account Expansion Motion",
+        "detail": "The NRR of 112% validates the expansion playbook. Hire two additional Customer Success Managers focused exclusively on expansion to increase expansion ARR from 18% to 25% of total new ARR.",
+        "effort": "Medium",
+        "impact": "High"
+      },
+      {
+        "id": "r3",
+        "priority": "low",
+        "title": "Formalise the Organic Content Programme",
+        "detail": "The CAC improvement is partly attributable to organic search. Formalise this with a dedicated content calendar, two technical writers, and a monthly SEO review cadence to sustain the trend.",
+        "effort": "Low",
+        "impact": "Medium"
+      }
+    ]
+  }
+}

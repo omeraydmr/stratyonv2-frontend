@@ -1,0 +1,87 @@
+[
+  {
+    "id": "rpt_005",
+    "firmId": "firm_001",
+    "title": "Q2 2025 Baseline Assessment",
+    "status": "completed",
+    "createdAt": "2025-07-03T08:00:00Z",
+    "completedAt": "2025-07-09T11:20:00Z",
+    "summary": "Initial baseline established across all four strategic pillars. Digital maturity and operational efficiency identified as primary development areas for the year ahead.",
+    "score": 58,
+    "tags": ["baseline", "strategy", "quarterly"]
+  },
+  {
+    "id": "rpt_006",
+    "firmId": "firm_001",
+    "title": "Q3 2025 Operational Review",
+    "status": "completed",
+    "createdAt": "2025-09-15T09:00:00Z",
+    "completedAt": "2025-09-22T14:45:00Z",
+    "summary": "Measurable progress on efficiency initiatives following Q2 recommendations. Cloud migration Phase 1 completed on schedule. Talent pipeline concerns remain elevated.",
+    "score": 63,
+    "tags": ["quarterly", "operations", "review"]
+  },
+  {
+    "id": "rpt_007",
+    "firmId": "firm_001",
+    "title": "Q4 2025 Year-End Performance Report",
+    "status": "completed",
+    "createdAt": "2025-12-02T08:30:00Z",
+    "completedAt": "2025-12-10T17:00:00Z",
+    "summary": "Strong year-end close. Revenue growth of 9.4% YoY exceeded target. Three of five strategic goals on track; talent retention initiative launched in November showing early positive indicators.",
+    "score": 71,
+    "tags": ["annual", "performance", "strategy", "year-end"]
+  },
+  {
+    "id": "rpt_001",
+    "firmId": "firm_001",
+    "title": "Q1 2026 Strategic Performance Analysis",
+    "status": "completed",
+    "createdAt": "2026-01-15T10:00:00Z",
+    "completedAt": "2026-01-20T14:30:00Z",
+    "summary": "Overall performance improved by 12% compared to Q4 2025. Key strengths in digital transformation adoption and operational efficiency. Technology debt and talent attrition remain the primary risks to address.",
+    "score": 82,
+    "tags": ["quarterly", "strategy", "performance"]
+  },
+  {
+    "id": "rpt_002",
+    "firmId": "firm_001",
+    "title": "Risk Assessment — Technology Infrastructure",
+    "status": "completed",
+    "createdAt": "2026-02-10T09:00:00Z",
+    "completedAt": "2026-02-14T16:00:00Z",
+    "summary": "3 high-priority risks identified in legacy systems. EOL server clusters and incomplete DR coverage are the most pressing concerns. Mitigation plan recommended with 90-day implementation timeline.",
+    "score": 64,
+    "tags": ["risk", "technology", "infrastructure"]
+  },
+  {
+    "id": "rpt_004",
+    "firmId": "firm_001",
+    "title": "Competitive Landscape & Market Positioning",
+    "status": "completed",
+    "createdAt": "2026-03-18T10:00:00Z",
+    "completedAt": "2026-03-25T15:30:00Z",
+    "summary": "Firm holds a differentiated position in mid-market enterprise automation. Two emerging competitors identified. Pricing strategy review recommended to defend market share in the SMB segment.",
+    "score": 74,
+    "tags": ["market", "competitive", "positioning"]
+  },
+  {
+    "id": "rpt_008",
+    "firmId": "firm_001",
+    "title": "Q2 2026 Revenue & Growth Analysis",
+    "status": "completed",
+    "createdAt": "2026-05-01T08:00:00Z",
+    "completedAt": "2026-05-08T13:15:00Z",
+    "summary": "Revenue up 14.2% QoQ driven by expansion in existing accounts and two new enterprise wins. Customer acquisition cost decreased 7% following marketing funnel optimisation.",
+    "score": 79,
+    "tags": ["quarterly", "revenue", "growth"]
+  },
+  {
+    "id": "rpt_003",
+    "firmId": "firm_001",
+    "title": "Q3 2026 Strategic Outlook Report",
+    "status": "in_progress",
+    "createdAt": "2026-05-10T08:00:00Z",
+    "tags": ["quarterly", "strategy", "outlook"]
+  }
+]
